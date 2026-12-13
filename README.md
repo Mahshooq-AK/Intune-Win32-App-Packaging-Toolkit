@@ -1,5 +1,7 @@
 # Intune Win32 App Packaging Toolkit
 
+> **New to this?** Read the [step-by-step PDF guide](Intune-Win32-App-Packaging-Toolkit-Guide.pdf). It is written for beginners.
+
 Templates and a small helper for packaging and deploying Windows apps through Microsoft Intune.
 
 ## What is inside
